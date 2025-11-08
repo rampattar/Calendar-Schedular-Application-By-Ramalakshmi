@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Calendar-Schedular-Application-By-Ramalakshmi/static/css/main.0379c974.css",
+    "main.js": "/Calendar-Schedular-Application-By-Ramalakshmi/static/js/main.a7d420fd.js",
+    "static/media/calendar.jpg": "/Calendar-Schedular-Application-By-Ramalakshmi/static/media/calendar.c4ffabc569884377e7bd.jpg",
+    "static/media/calback.jpg": "/Calendar-Schedular-Application-By-Ramalakshmi/static/media/calback.992a5653d5d9783aab2a.jpg",
+    "index.html": "/Calendar-Schedular-Application-By-Ramalakshmi/index.html",
+    "main.0379c974.css.map": "/Calendar-Schedular-Application-By-Ramalakshmi/static/css/main.0379c974.css.map",
+    "main.a7d420fd.js.map": "/Calendar-Schedular-Application-By-Ramalakshmi/static/js/main.a7d420fd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0379c974.css",
+    "static/js/main.a7d420fd.js"
+  ]
+}
